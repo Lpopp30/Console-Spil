@@ -1,0 +1,14 @@
+C:\Users\loupop\source\repos\Spillet\Spillet\bin\Debug\net8.0\Spillet.exe
+C:\Users\loupop\source\repos\Spillet\Spillet\bin\Debug\net8.0\Spillet.deps.json
+C:\Users\loupop\source\repos\Spillet\Spillet\bin\Debug\net8.0\Spillet.runtimeconfig.json
+C:\Users\loupop\source\repos\Spillet\Spillet\bin\Debug\net8.0\Spillet.dll
+C:\Users\loupop\source\repos\Spillet\Spillet\bin\Debug\net8.0\Spillet.pdb
+C:\Users\loupop\source\repos\Spillet\Spillet\obj\Debug\net8.0\Spillet.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\loupop\source\repos\Spillet\Spillet\obj\Debug\net8.0\Spillet.AssemblyInfoInputs.cache
+C:\Users\loupop\source\repos\Spillet\Spillet\obj\Debug\net8.0\Spillet.AssemblyInfo.cs
+C:\Users\loupop\source\repos\Spillet\Spillet\obj\Debug\net8.0\Spillet.csproj.CoreCompileInputs.cache
+C:\Users\loupop\source\repos\Spillet\Spillet\obj\Debug\net8.0\Spillet.dll
+C:\Users\loupop\source\repos\Spillet\Spillet\obj\Debug\net8.0\refint\Spillet.dll
+C:\Users\loupop\source\repos\Spillet\Spillet\obj\Debug\net8.0\Spillet.pdb
+C:\Users\loupop\source\repos\Spillet\Spillet\obj\Debug\net8.0\Spillet.genruntimeconfig.cache
+C:\Users\loupop\source\repos\Spillet\Spillet\obj\Debug\net8.0\ref\Spillet.dll

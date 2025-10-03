@@ -1,0 +1,21 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Spillet
+{
+    public static class Players
+    {
+        public static double Health { get; set; }
+
+        static Players()
+        {
+            Health = 100;
+        }
+
+
+
+    }
+}
